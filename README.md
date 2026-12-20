@@ -31,7 +31,7 @@ Entries are ordered alphabetically within each section. Projects listed here are
 - [IronClaw](https://github.com/nearai/ironclaw) - Rust agent runtime inspired by OpenClaw that puts privacy, security and extensibility first.
 - [MicroClaw](https://github.com/microclaw/microclaw) - Rust assistant that lives in chat apps and runs tools, following design ideas from NanoClaw.
 - [Moltis](https://github.com/moltis-org/moltis) - Personal agent server in a single Rust binary, with sandboxed execution, several model providers, voice, memory, chat channels and MCP tools.
-- [openclaw-rs](https://github.com/deputyos/openclaw-rs) - Community Rust implementation of OpenClaw as a set of crates for the gateway, agent runtime, model providers, channels and CLI (maintained by the list authors).
+- [openclaw-rs](https://github.com/deputyos/openclaw-rs) - Early community Rust implementation of OpenClaw as a set of crates for the gateway, agent runtime, model providers, channels and CLI; the gateway does not yet run agents end to end (maintained by the list authors).
 - [ZeptoClaw](https://github.com/qhkm/zeptoclaw) - Local-first assistant in one Rust binary that bundles tools, memory, channels, providers and sandboxed execution.
 - [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) - Small Rust assistant runtime with swappable providers, channels and tools, built to run on modest hardware.
 
@@ -62,8 +62,8 @@ Entries are ordered alphabetically within each section. Projects listed here are
 
 - [ClawX](https://github.com/ValueCell-ai/ClawX) - Desktop app that puts a graphical interface over OpenClaw so it can be set up and used without a terminal.
 - [OpenClaw Easy Desktop](https://github.com/openclaw-easy/openclaw-easy-desktop) - One-click desktop installer and app for running OpenClaw on macOS and Windows.
-- [OpenClawMU](https://github.com/deputyos/openclawMU) - Fork of OpenClaw that adds multi-tenancy, with per-tenant tokens, sessions, memory, sandboxes, quotas and backups; tenant isolation is still being hardened (maintained by the list authors).
-- [OpenClawOS](https://github.com/deputyos/openclawOS) - Fork of OpenClaw restructured as a kernel with process-isolated channel apps that talk to it over IPC (maintained by the list authors).
+- [OpenClawMU](https://github.com/deputyos/openclawMU) - Early fork of OpenClaw that adds multi-tenancy, with per-tenant tokens, sessions, memory, sandboxes, quotas and backups; tenant isolation is still being hardened and the fork trails upstream (maintained by the list authors).
+- [OpenClawOS](https://github.com/deputyos/openclawOS) - Experimental fork of OpenClaw being restructured around a kernel with process-isolated channel apps; the kernel and IPC layer are not wired up yet (maintained by the list authors).
 
 ## Deployment and operations
 
