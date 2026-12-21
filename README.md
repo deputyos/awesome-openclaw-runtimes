@@ -47,6 +47,7 @@ Entries are ordered alphabetically within each section. Projects listed here are
 
 - [nanobot](https://github.com/HKUDS/nanobot) - Compact Python personal agent from the HKU Data Intelligence Lab with chat channels, tools and memory.
 - [NanoClaw](https://github.com/nanocoai/nanoclaw) - TypeScript assistant that runs each agent in its own container on your machine and talks to you through chat apps.
+- [OpenMozi](https://github.com/spytensor/openmozi) - Hackable TypeScript agent OS inspired by OpenClaw, built around isolated agents with their own workspaces and memory.
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Python personal assistant from the AgentScope team that runs locally or in the cloud and connects to several chat apps.
 - [Safestclaw](https://github.com/princezuda/safestclaw) - Python assistant that handles many requests with intent matching instead of a language model, to reduce exposure to prompt injection.
 - [TinyAGI](https://github.com/TinyAGI/tinyagi) - TypeScript orchestrator for teams of agents, formerly called TinyClaw.
